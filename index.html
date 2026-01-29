@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Be My Valentine ❤️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Music -->
+  <audio id="loveSong" src="https://www.bensound.com/bensound-music/bensound-romantic.mp3"></audio>
+
+  <div class="container">
+    <h1>💖 Changkhonbi 💖</h1>
+    <p>You make my world brighter every day</p>
+
+    <h2 class="valentine-text">Will you be my Valentine, My love?💌</h2>
+
+    <button onclick="playMusic()">Click Here 💕</button>
+
+    <!-- YES / NO buttons -->
+    <div id="yesno" style="display:none;">
+      <button onclick="yesClicked()">YES 💖</button>
+      <button onclick="noClicked()">NO 😢</button>
+    </div>
+
+    <p id="surprise"></p>
+  </div>
+
+  <div class="hearts"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
